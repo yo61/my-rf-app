@@ -3,6 +3,10 @@
 Releases of this app. The kit releases it has absorbed are recorded in `.rocketflare.json`
 (`kit`, `history`) and described in `docs/upgrades/`.
 
+## 0.9.0
+
+- The release banner is violet: release "Violet".
+
 ## 0.8.0
 
 - The release banner is amber: release "Amber".
