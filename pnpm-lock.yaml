@@ -118,7 +118,7 @@ importers:
         version: 2.2.0(react@19.3.1)
       '@hono/zod-validator':
         specifier: ^0.9.1
-        version: 0.9.1(hono@4.13.16)(zod@4.6.7)
+        version: 0.9.1(hono@4.13.26)(zod@4.6.7)
       '@modelcontextprotocol/server':
         specifier: 2.4.0
         version: 2.4.0
@@ -139,16 +139,16 @@ importers:
         version: 4.4.0
       drizzle-cube:
         specifier: 0.12.2
-        version: 0.12.2(@anthropic-ai/sdk@1.4.0(zod@4.6.7))(@neondatabase/serverless@1.2.0)(@types/react@19.3.0)(cors@2.8.6)(d3@7.9.0)(drizzle-orm@0.45.4(@neondatabase/serverless@1.2.0)(@opentelemetry/api@1.10.0)(postgres@4.0.0))(express@5.3.0)(hono@4.13.16)(immer@11.1.18)(react-dom@19.3.1(react@19.3.1))(react-grid-layout@2.3.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-is@19.3.1)(react@19.3.1)(recharts@3.10.1(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react-is@19.3.1)(react@19.3.1)(redux@5.0.1))(solid-js@1.9.18)(use-sync-external-store@1.6.0(react@19.3.1))(zod@4.6.7)
+        version: 0.12.2(@anthropic-ai/sdk@1.4.0(zod@4.6.7))(@neondatabase/serverless@1.2.0)(@types/react@19.3.0)(cors@2.8.6)(d3@7.9.0)(drizzle-orm@0.45.4(@neondatabase/serverless@1.2.0)(@opentelemetry/api@1.10.0)(postgres@4.0.0))(express@5.3.0)(hono@4.13.26)(immer@11.1.18)(react-dom@19.3.1(react@19.3.1))(react-grid-layout@2.3.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-is@19.3.1)(react@19.3.1)(recharts@3.10.1(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react-is@19.3.1)(react@19.3.1)(redux@5.0.1))(solid-js@1.9.18)(use-sync-external-store@1.6.0(react@19.3.1))(zod@4.6.7)
       drizzle-orm:
         specifier: ^0.45.4
         version: 0.45.4(@neondatabase/serverless@1.2.0)(@opentelemetry/api@1.10.0)(postgres@4.0.0)
       hono:
-        specifier: ^4.13.16
-        version: 4.13.16
+        specifier: ^4.13.26
+        version: 4.13.26
       hono-pino:
         specifier: ^0.10.3
-        version: 0.10.3(hono@4.13.16)(pino@10.4.0)
+        version: 0.10.3(hono@4.13.26)(pino@10.4.0)
       jose:
         specifier: ^6.2.14
         version: 6.2.15
@@ -2775,8 +2775,8 @@ packages:
       hono: '>=4.0.0'
       pino: '>=7.1.0'
 
-  hono@4.13.16:
-    resolution: {integrity: sha512-AOLOEhvrV+iH92xXCnFr/5+3KjPKcI3xP63XJtX5spAnkznPdHijlIsUTpi7/9EhWqrTCekw5c5zh1K+YsVw7A==}
+  hono@4.13.26:
+    resolution: {integrity: sha512-VHFrQfA69ha3J0bpxZ0P0GgoKVv6vMH6kmhYC5jmWfRrDt3z5GspR7UrCSyDAc63reI9VvsfdWvPUXjzNU3xYQ==}
     engines: {node: '>=16.9.0'}
 
   html-encoding-sniffer@7.0.0:
@@ -4739,13 +4739,13 @@ snapshots:
     dependencies:
       react: 19.3.1
 
-  '@hono/node-server@2.1.6(hono@4.13.16)':
+  '@hono/node-server@2.1.6(hono@4.13.26)':
     dependencies:
-      hono: 4.13.16
+      hono: 4.13.26
 
-  '@hono/zod-validator@0.9.1(hono@4.13.16)(zod@4.6.7)':
+  '@hono/zod-validator@0.9.1(hono@4.13.26)(zod@4.6.7)':
     dependencies:
-      hono: 4.13.16
+      hono: 4.13.26
       zod: 4.6.7
 
   '@iarna/toml@2.2.5': {}
@@ -4930,7 +4930,7 @@ snapshots:
 
   '@modelcontextprotocol/sdk@1.32.2(zod@4.6.7)':
     dependencies:
-      '@hono/node-server': 2.1.6(hono@4.13.16)
+      '@hono/node-server': 2.1.6(hono@4.13.26)
       ajv: 8.20.0
       ajv-formats: 3.0.1(ajv@8.20.0)
       content-type: 1.0.5
@@ -4940,7 +4940,7 @@ snapshots:
       eventsource-parser: 3.1.1
       express: 5.3.0
       express-rate-limit: 8.7.2(express@5.3.0)
-      hono: 4.13.16
+      hono: 4.13.26
       jose: 6.2.15
       json-schema-typed: 8.0.2
       pkce-challenge: 5.0.1
@@ -5962,7 +5962,7 @@ snapshots:
 
   dotenv@18.0.9: {}
 
-  drizzle-cube@0.12.2(@anthropic-ai/sdk@1.4.0(zod@4.6.7))(@neondatabase/serverless@1.2.0)(@types/react@19.3.0)(cors@2.8.6)(d3@7.9.0)(drizzle-orm@0.45.4(@neondatabase/serverless@1.2.0)(@opentelemetry/api@1.10.0)(postgres@4.0.0))(express@5.3.0)(hono@4.13.16)(immer@11.1.18)(react-dom@19.3.1(react@19.3.1))(react-grid-layout@2.3.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-is@19.3.1)(react@19.3.1)(recharts@3.10.1(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react-is@19.3.1)(react@19.3.1)(redux@5.0.1))(solid-js@1.9.18)(use-sync-external-store@1.6.0(react@19.3.1))(zod@4.6.7):
+  drizzle-cube@0.12.2(@anthropic-ai/sdk@1.4.0(zod@4.6.7))(@neondatabase/serverless@1.2.0)(@types/react@19.3.0)(cors@2.8.6)(d3@7.9.0)(drizzle-orm@0.45.4(@neondatabase/serverless@1.2.0)(@opentelemetry/api@1.10.0)(postgres@4.0.0))(express@5.3.0)(hono@4.13.26)(immer@11.1.18)(react-dom@19.3.1(react@19.3.1))(react-grid-layout@2.3.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-is@19.3.1)(react@19.3.1)(recharts@3.10.1(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react-is@19.3.1)(react@19.3.1)(redux@5.0.1))(solid-js@1.9.18)(use-sync-external-store@1.6.0(react@19.3.1))(zod@4.6.7):
     dependencies:
       '@modelcontextprotocol/sdk': 1.32.2(zod@4.6.7)
       '@tanstack/react-query': 5.105.3(@types/react@19.3.0)(react@19.3.1)
@@ -5983,7 +5983,7 @@ snapshots:
       cors: 2.8.6
       drizzle-orm: 0.45.4(@neondatabase/serverless@1.2.0)(@opentelemetry/api@1.10.0)(postgres@4.0.0)
       express: 5.3.0
-      hono: 4.13.16
+      hono: 4.13.26
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
       react-grid-layout: 2.3.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -6290,13 +6290,13 @@ snapshots:
 
   highlight.js@11.12.0: {}
 
-  hono-pino@0.10.3(hono@4.13.16)(pino@10.4.0):
+  hono-pino@0.10.3(hono@4.13.26)(pino@10.4.0):
     dependencies:
       defu: 6.1.7
-      hono: 4.13.16
+      hono: 4.13.26
       pino: 10.4.0
 
-  hono@4.13.16: {}
+  hono@4.13.26: {}
 
   html-encoding-sniffer@7.0.0:
     dependencies:
